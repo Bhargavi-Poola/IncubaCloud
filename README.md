@@ -131,15 +131,19 @@ Read the original DBERT engineering case study:
 
 [Architecting IncubaCloud: Production Full-Stack Development on Render](https://dbert.in/blog/architecting-incubacloud-production-full-stack-development-w)
 
-## 🏅 DBERT Accreditation
+## 🏅 DBERT Verified Credential
 
-This repository is associated with the DBERT Technical Writing and Engineering Case Study initiative.
+**Verified Candidate:** Bhargavi Poola
 
-**Author:** Bhargavi Poola
+**Track:** Full Stack Web Development
 
-**Track:** Full Stack Development
+**Certificate ID:** `CERT-DBERT-2026-FSD-156`
 
-**Credential ID:** DBERT-FELLOW-2026
+**Permanent Intern ID:** `DBERT-2026-INT-1412`
+
+**Academic Score:** 88/100 (A+)
+
+**Verification:** [Verify Official DBERT Credential](https://dbert.in/verify)
 
 [Verify DBERT Credentials](https://dbert.in/verify)
 
